@@ -4,3 +4,6 @@ wrangler.jsonc
 .git
 .github
 .wrangler
+worker.mjs
+faq.mjs
+worker.test.mjs
